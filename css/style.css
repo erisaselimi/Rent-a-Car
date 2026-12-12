@@ -82,3 +82,77 @@ main {
     border-radius: 50%;
     padding: 3px;
 } 
+/* NAVIGATION /
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    flex-wrap: wrap;
+}
+
+nav a {
+    font-weight: 600;
+    font-size: .94rem;
+    color: #e8edf5;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--gold);
+}
+
+
+/ LOGIN AND REGISTER BUTTONS /
+
+.nav-auth {
+    display: flex;
+    gap: 9px;
+    align-items: center;
+}
+
+
+/ BUTTONS /
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 0;
+    border-radius: 9px;
+    padding: 11px 18px;
+
+    background: var(--blue);
+    color: white;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: .2s;
+}
+
+.btn:hover {
+    filter: brightness(1.1);
+    transform: translateY(-1px);
+}
+
+
+/ GOLD BUTTON /
+
+.btn.gold {
+    background: var(--gold);
+    color: #172235;
+}
+
+
+/ OUTLINE BUTTON */
+
+.btn.outline {
+    background: transparent;
+    border: 1px solid #ffffff80;
+    color: white;
+}
